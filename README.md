@@ -5,7 +5,7 @@
 AI-first founder building scalable systems.
 *I help companies ship AI-powered products and keep their systems secure, reliable, and scalable.*
 
-**Based in** Hamburg, Germany · Dubai
+**Based in** Hamburg, Germany
 
 **[Twentyfirst Media Group](https://twentyfirst.media/)** — AI, security & infrastructure. One partner, one goal.
 
