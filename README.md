@@ -1,40 +1,59 @@
-# Hi, I'm Robin 👋
+<a href="https://robintrepte.de">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
+    <img src="assets/banner-light.webp" alt="Robin Trepte, Hamburg. I build AI products. Then I run them." width="100%">
+  </picture>
+</a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/robintrepte/) [![Malt](https://img.shields.io/badge/Malt-F37421?style=for-the-badge)](https://www.malt.de/profile/robintrepte) [![Email Icon](https://img.shields.io/badge/%20-%20-FFFFFF?style=for-the-badge&logo=minutemailer&logoColor=333333)](mailto:robin@twentyfirst.media)
+Hi, I'm Robin, founder and tech & design lead of [Twentyfirst Media Group](https://twentyfirst.media/en) in Hamburg. I design, build and operate software: AI platforms, SaaS products, open-source tools and a few games. Off the keyboard, I'm a licensed golf coach.
 
-AI-first founder building scalable systems.
-*I help companies ship AI-powered products and keep their systems secure, reliable, and scalable.*
+[Website](https://robintrepte.de) · [LinkedIn](https://www.linkedin.com/in/robintrepte/) · [Malt](https://www.malt.de/profile/robintrepte) · [Email](mailto:robin@twentyfirst.media)
 
-**Based in** Hamburg, Germany
+## Twentyfirst
 
-**[Twentyfirst Media Group](https://twentyfirst.media/)** — AI, security & infrastructure. One partner, one goal.
+| | |
+|---|---|
+| **[twentyfirst.ai](https://twentyfirst.ai)** | Leading AI models through one API, in EU regions, with a protection layer that masks personal data before text models see it |
+| **[twentyfirst.dev](https://dev.twentyfirst.ai)** | Software studio for websites, apps, CRM and automation |
+| **[twentyfirst.academy](https://twentyfirst.academy)** | Practical AI training for teams, including EU AI Act literacy |
 
-## 🚀 What I Do
+## Open source
 
-- Founder @ [Twentyfirst Media](https://twentyfirst.media/) — digital agency & business group
-- Web development & app development
-- AI automation, agents & intelligent systems
-- Security, infrastructure & DevOps
-- Hosting, backups & 24/7 operations
-- Compliance & operations
+| | |
+|---|---|
+| **[Twentyfirst UI](https://github.com/twentyfirstmedia/ui)** | Two React UI kits with one API, plus web components and an MCP server for coding agents · [Website](https://ui.twentyfirst.media) |
+| **[Hollowmere](https://github.com/robintrepte/hollowmere.tretu.de)** | Cozy Godot 4 farming game with online co-op, playable in the browser · [Play](https://hollowmere.tretu.de) |
+| **[Nano Banana Studio](https://github.com/robintrepte/replicate-nano-banana-2-gui)** | Local image generation GUI: one HTML file, one Node script, no npm packages |
+| **[Sync](https://github.com/robintrepte/sync)** | Share a keyboard, mouse and clipboard between Windows and macOS, built with Tauri |
+| **[DICOM Viewer](https://github.com/robintrepte/dicom-viewer)** | Lightweight, private viewer for medical images, in Python |
+| **[Family Planner](https://github.com/robintrepte/familyplanner)** | Self-hosted week planner for families, with A/B weeks |
 
-## 🧠 Tech Stack
+## Products
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white) ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
+**AI**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-008CDD?style=for-the-badge&logo=stripe&logoColor=white)
+- [Chatteo](https://chatteo.de): AI chat with many models for individuals and teams, processed in the EU by default
+- [21humanize](https://humanize.twentyfirst.ai): writing assistant that turns drafts into natural German or English
+- [Reblogger](https://reblogger.ai): turns a URL or topic into a complete blog article
+- [iai.studio](https://iai.twentyfirst.media): virtual creators with a consistent face, from photos to reels
+- [DuneLead](https://dunelead.com): WhatsApp AI agent for Dubai real-estate leads
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white) ![Drizzle](https://img.shields.io/badge/Drizzle-2D3748?style=for-the-badge&logo=drizzle&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+**Data and trading**
 
-![OpenAI](https://img.shields.io/badge/OpenAI-74aa9c?style=for-the-badge) ![Claude](https://img.shields.io/badge/Claude-CC785C?style=for-the-badge&logo=anthropic&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google-gemini&logoColor=white) ![Replicate](https://img.shields.io/badge/Replicate-414833?style=for-the-badge&logo=replicate&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-FF6D5A?style=for-the-badge&logo=n8n&logoColor=white)
+- [Capitaso](https://capitaso.de): German real-estate data on a 3D map, with sources for every figure
+- [21trading](https://trading.twentyfirst.media): AI trading terminal for Polymarket and Alpaca that works within your limits
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Hetzner](https://img.shields.io/badge/Hetzner-D50C2D?style=for-the-badge&logo=hetzner&logoColor=white)
+**Gaming**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge) ![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Termius](https://img.shields.io/badge/Termius-000000?style=for-the-badge&logo=termius&logoColor=white) ![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
+- [Tretu](https://tretu.de): gaming community, running since 2011
+- [Saga](https://saga.tretu.de): pen-and-paper adventures led by an AI game master
+- [Tretu Play](https://play.tretu.de): free multiplayer browser games
+- [Tretu City](https://city.tretu.de): city builder you can play together in real time
 
-🌱 Always learning new tools, new stacks, new solutions.
+## Stack
 
----
+TypeScript, React, Next.js, Tailwind CSS, Node.js, Postgres, Drizzle, Stripe, MCP, Claude, OpenAI, Gemini, Replicate. Also Swift, PHP, Python, Tauri and Godot when the project calls for it.
 
-Open to interesting projects!
-Let's build something big.
+## Work with me
+
+I help companies put AI to work, from the first use case to secure operation. [Send me an email](mailto:robin@twentyfirst.media) or [take a look at Twentyfirst](https://twentyfirst.media/en).
